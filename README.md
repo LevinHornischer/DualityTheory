@@ -44,7 +44,7 @@ Week | Date       | Chapter | Lecture | Exercise
  4   | 04.11.2026 | 2   | Sec. 2.2.1, app. A1 on equivalence relations and quotients | ex. 2.c, 2.g
  5   | 11.11.2026 | -   | _Cancelled_ |
  6   | 18.11.2026 | 2   | Finishing ch. 2, until def. 3.1 | Ex. 2.h-i (optional, if you know rings, ex. 2.j)
- 7   | 25.11.2026 | 3   | Starting with ch. 3 | Ex. 3.a and 3.b (1-3) 
+ 7   | 25.11.2026 | 3   | Finished sec. 3.1.1| Ex. 3.a and 3.b (1-3) 
  8   | 02.12.2026 | 3   | Finished sec. 3.1 | Ex. 3.c-e
  9   | 09.12.2026 | 3   | Finishing ch. 3 | Ex. 3.g-j (you can skip 3.i)
 10   | 16.12.2026 | 4   | Sec. 4.1 and 4.2.1 | Ex. 4.a-b
