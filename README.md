@@ -46,12 +46,12 @@ Week | Date       | Chapter | Lecture | Exercise
  6   | 18.11.2026 | 2   | Finishing ch. 2, until def. 3.1 | Ex. 2.h-i (optional, if you know rings, ex. 2.j)
  7   | 25.11.2026 | 3   | Finished sec. 3.1.1| Ex. 3.a and 3.b (1-3) 
  8   | 02.12.2026 | 3   | Finished sec. 3.2.1 | Ex. 3.c, d, e, g
- 9   | 09.12.2026 | 3   | Finishing ch. 3 | Ex. 3.g-j (you can skip 3.i)
-10   | 16.12.2026 | 4   | Sec. 4.1 and 4.2.1 | Ex. 4.a-b
-11   | 23.12.2026 | 4   | Finishing sec. 4.2 | 4.c-e, optionally 4.f
-12   | 13.01.2027 | 4   | Discussing example exam and exercises | Revise your own solutions
-13   | 20.01.2027 | 5   | Sec. 4.3.1-2 | 4.f and, if interested, attempting the proofs in sec. 4.3.3-5 yourself
-14   | 27.01.2027 | 6   | Sec. 5.1 and sketch of 5.2 | Ex. 5.b (not relevant for final exam)
+ 9   | 09.12.2026 | 3   | ~~Finishing ch. 3~~ | Ex. 3.g-j (you can skip 3.i)
+10   | 16.12.2026 | 4   | ~~Sec. 4.1 and 4.2.1~~ | Ex. 4.a-b
+11   | 23.12.2026 | 4   | ~~Finishing sec. 4.2~~ | 4.c-e, optionally 4.f
+12   | 13.01.2027 | 4   | ~~Discussing example exam and exercises~~ | Revise your own solutions
+13   | 20.01.2027 | 5   | ~~Sec. 4.3.1-2~~ | 4.f and, if interested, attempting the proofs in sec. 4.3.3-5 yourself
+14   | 27.01.2027 | 6   | ~~Sec. 5.1 and sketch of 5.2~~ | Ex. 5.b (not relevant for final exam)
 15   | 03.02.2027 | -   | Exam | -
 
     
